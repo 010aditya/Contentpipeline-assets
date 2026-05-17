@@ -1,0 +1,1 @@
+Transient video assets only. No code or secrets.
